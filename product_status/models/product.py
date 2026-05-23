@@ -90,8 +90,8 @@ class ProductProduct(models.Model):
         """
 
     @api.model
-    def _read_group_state_id(self, states, domain):
-        return states.search([])
+    def _read_group_state_id(self, states, domain, order=None):
+        return states.search([], order=order)
 
     def _compute_has_status_date(self):
         for rec in self:

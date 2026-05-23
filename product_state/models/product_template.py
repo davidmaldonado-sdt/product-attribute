@@ -63,5 +63,5 @@ class ProductTemplate(models.Model):
         record.product_state_id = product_state.id
 
     @api.model
-    def _read_group_state_id(self, states, domain):
-        return states.search([])
+    def _read_group_state_id(self, states, domain, order=None):
+        return states.search([], order=order)
